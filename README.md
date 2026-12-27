@@ -1,4 +1,4 @@
-# Obelisk Database 1.0.0-alpha
+# Obelisk Database 1.0.0-alpha.1
 
 Optional server-side plugin for the Obelisk 1.0 contract (>=1.0.0, <1.1.0). Tested against the 1.0.0-beta engine checkout. Use .NET 10 with Obelisk-Engine in a sibling directory or set ObeliskSource to its absolute path. Otherwise restore requires a feed with Obelisk.Plugin 1.0.0-beta.
 
