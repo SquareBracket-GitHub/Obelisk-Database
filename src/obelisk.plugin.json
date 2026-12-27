@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "name": "database",
+  "version": "1.0.0-alpha",
+  "engineMinimum": "1.0.0",
+  "engineMaximumExclusive": "1.1.0",
+  "assembly": "Obelisk.Plugins.Database.dll",
+  "entryPoint": "Obelisk.Plugins.Database.DatabasePlugin"
+}

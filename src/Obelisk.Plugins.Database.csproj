@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><EnableDynamicLoading>true</EnableDynamicLoading></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MySqlConnector" Version="2.6.2" />
+    <PackageReference Include="Npgsql" Version="10.0.4" />
+    <PackageReference Include="StackExchange.Redis" Version="2.13.26" />
+    <ProjectReference Condition="'$(ObeliskSource)' != ''" Include="$(ObeliskSource)/src/Obelisk.Plugin/Obelisk.Plugin.csproj" />
+    <PackageReference Condition="'$(ObeliskSource)' == ''" Include="Obelisk.Plugin" Version="[1.0.0-beta]" />
+    <None Update="obelisk.plugin.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

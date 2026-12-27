@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Obelisk.Plugins.Database.csproj" />
+  <Project Path="tests/Database.Tests.csproj" />
+</Solution>
